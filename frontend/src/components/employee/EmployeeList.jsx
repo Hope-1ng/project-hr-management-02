@@ -58,8 +58,8 @@ const EmployeeList = () => {
       setLoading(true);
       setError(null);
       
-      console.log("Fetching employees from: /emp/employees");
-      const response = await axiosInstance.get("/emp/employees");
+      console.log("Fetching employees from: /admin/employees");
+      const response = await axiosInstance.get("/admin/employees");
       
       console.log("Employees response:", response.data);
       
